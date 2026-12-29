@@ -1,0 +1,1 @@
+An Excel-based analysis project of a Scottish Power Energy Networks dataset wherein actionable insights were formed for a fictional business within the power industry. Notably, hypothesis tests were utilised to ... WHEREAS pareto charts determine demand figures at specific time intervals.
